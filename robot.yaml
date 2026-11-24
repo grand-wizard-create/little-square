@@ -1,0 +1,5 @@
+rate_hz: 20
+robot:
+  type: irobot_create2
+  isolate: true
+devices: []
