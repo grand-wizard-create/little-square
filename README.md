@@ -4,8 +4,13 @@ Your iRobot Create 2 shows GO, plays a short tune, then drives a slow 40 cm squa
 on the spot at each corner, and plays another tune at the end. It drives at 0.1 m/s, a fifth of
 its top speed.
 
-The moment a bumper, a cliff sensor or a wheel drop trips, it stops its wheels, shows OOPS and
-ends. Each side and each turn also has a time limit, so a slipping wheel can't keep it going.
+It stops its wheels, shows OOPS and ends the moment:
+
+- a bumper, a cliff sensor or a wheel drop trips,
+- the robot drops out of Safe mode (its own safety stop),
+- its sensor readings stop coming (the cable came loose, or the robot fell asleep),
+- a side or a turn takes much longer than it should: a slipping wheel, or odometry that stopped
+  counting.
 
 ## What it runs on
 
